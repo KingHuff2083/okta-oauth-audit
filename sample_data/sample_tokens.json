@@ -1,0 +1,83 @@
+{
+  "users": [
+    {
+      "userKey": "priya.nair@example.com",
+      "tokens": [
+        {
+          "clientId": "1234567890-abc.apps.googleusercontent.com",
+          "displayText": "Figma",
+          "scopes": [
+            "https://www.googleapis.com/auth/userinfo.email",
+            "https://www.googleapis.com/auth/userinfo.profile"
+          ],
+          "nativeApp": false,
+          "anonymous": false
+        },
+        {
+          "clientId": "9988776655-zzz.apps.googleusercontent.com",
+          "displayText": "Notion",
+          "scopes": [
+            "https://www.googleapis.com/auth/drive",
+            "https://www.googleapis.com/auth/calendar"
+          ],
+          "nativeApp": false,
+          "anonymous": false
+        }
+      ]
+    },
+    {
+      "userKey": "marcus.lee@example.com",
+      "tokens": [
+        {
+          "clientId": "5551234567-def.apps.googleusercontent.com",
+          "displayText": "Zapier",
+          "scopes": [
+            "https://www.googleapis.com/auth/gmail.send",
+            "https://www.googleapis.com/auth/drive.file"
+          ],
+          "nativeApp": false,
+          "anonymous": false
+        },
+        {
+          "clientId": "unregistered-app-887766",
+          "displayText": "Unknown Reporting Tool",
+          "scopes": [
+            "https://www.googleapis.com/auth/admin.directory.user.readonly",
+            "https://www.googleapis.com/auth/admin.reports.audit.readonly"
+          ],
+          "nativeApp": false,
+          "anonymous": false
+        }
+      ]
+    },
+    {
+      "userKey": "ana.silva@example.com",
+      "tokens": [
+        {
+          "clientId": "1112223334-ghi.apps.googleusercontent.com",
+          "displayText": "Slack",
+          "scopes": [
+            "https://www.googleapis.com/auth/userinfo.email"
+          ],
+          "nativeApp": false,
+          "anonymous": false
+        }
+      ]
+    },
+    {
+      "userKey": "former.contractor@example.com",
+      "tokens": [
+        {
+          "clientId": "4445556667-jkl.apps.googleusercontent.com",
+          "displayText": "Personal Backup Tool",
+          "scopes": [
+            "https://www.googleapis.com/auth/cloud-platform",
+            "https://www.googleapis.com/auth/drive"
+          ],
+          "nativeApp": false,
+          "anonymous": false
+        }
+      ]
+    }
+  ]
+}

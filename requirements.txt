@@ -1,0 +1,6 @@
+# Only needed for --admin-email (live mode). --mock mode has zero dependencies.
+google-auth>=2.29.0
+google-api-python-client>=2.126.0
+
+# Dev/test
+pytest>=8.0.0
