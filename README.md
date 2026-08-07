@@ -1,4 +1,4 @@
-# OAuth Grant Audit
+# Google Workspace OAuth Grant Audit
 
 Flags risky third-party OAuth grants ("token sprawl") across a Google
 Workspace domain, so a security team can review and revoke access nobody
